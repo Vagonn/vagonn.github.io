@@ -72,6 +72,15 @@ h2{font-size:.85rem;text-transform:uppercase;letter-spacing:.12em;color:var(--mu
 .tag{background:rgba(255,169,40,.12);color:var(--accent-2);font-size:.75rem;font-weight:600;padding:2px 10px;border-radius:999px}
 .actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .soon{color:var(--muted);font-size:.95rem;border:1px dashed var(--line);padding:9px 16px;border-radius:10px}
+.products{list-style:none;margin:0 0 18px;padding:0;border:1px solid var(--line);border-radius:12px;background:rgba(0,0,0,.12)}
+.products li{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;padding:12px 14px}
+.products li + li{border-top:1px solid var(--line)}
+.products .info{flex:1 1 220px;min-width:0}
+.products .name{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;color:var(--text)}
+.products small{display:block;color:var(--muted);font-size:.9rem;line-height:1.45;margin-top:2px}
+.tag.free{background:rgba(87,214,141,.14);color:#6fe3a0}
+.tag.addon{background:rgba(163,167,207,.14);color:var(--muted)}
+.store{color:var(--muted);font-size:.85rem;border:1px dashed var(--line);padding:4px 10px;border-radius:8px;white-space:nowrap}
 .legal{margin-top:16px;font-size:.85rem;color:var(--muted)}
 .legal a{color:var(--muted)}
 .legal a:hover{color:var(--text)}
@@ -162,11 +171,34 @@ footer{padding:32px 0 40px;color:var(--muted);font-size:.85rem}
           <div class="tags"><span class="tag">Unity URP</span></div>
         </div>
       </div>
-      <p><strong>Water that looks real and floats real.</strong> Oceans, rivers and lakes for Unity URP, where every wave you see is a wave your boat feels: one water drives both the shader and the physics, so height, normal and velocity can be queried anywhere. Start with the free core. Add Pro for the FFT ocean, rivers and shorelines, and Boat Physics for true hull dynamics.</p>
+      <p><strong>Water that looks real and floats real.</strong> Oceans, rivers and lakes for Unity URP, where every wave you see is a wave your boat feels: one water drives both the shader and the physics, so height, normal and velocity can be queried anywhere.</p>
+      <!-- Three Asset Store products: at release each "soon" becomes that product's own Asset Store link. -->
+      <ul class="products">
+        <li>
+          <div class="info">
+            <div class="name">Water System <span class="tag free">Free</span></div>
+            <small>The core: Gerstner waves, water to the horizon, buoyancy, foam and underwater.</small>
+          </div>
+          <span class="store">Asset Store · soon</span>
+        </li>
+        <li>
+          <div class="info">
+            <div class="name">Water System Pro <span class="tag addon">Add-on</span></div>
+            <small>FFT ocean, rivers and waterfalls, shores and shore waves, ripples, caustics, reflections.</small>
+          </div>
+          <span class="store">Asset Store · soon</span>
+        </li>
+        <li>
+          <div class="info">
+            <div class="name">Boat Physics <span class="tag addon">Add-on</span></div>
+            <small>Hull hydrodynamics for your own boats and ships, and moorings.</small>
+          </div>
+          <span class="store">Asset Store · soon</span>
+        </li>
+      </ul>
       <div class="actions">
         <a class="btn" href="https://demo.fatalbug.dev">Try it in your browser</a>
         <a class="btn ghost" href="https://docs.fatalbug.dev/water/">Documentation</a>
-        <span class="soon">Coming soon to the Asset Store</span>
       </div>
     </div>
     <svg class="water" viewBox="0 0 400 220" aria-hidden="true">
