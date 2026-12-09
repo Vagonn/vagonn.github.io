@@ -78,7 +78,6 @@ h2{font-size:.85rem;text-transform:uppercase;letter-spacing:.12em;color:var(--mu
 .products .info{flex:1 1 220px;min-width:0}
 .products .name{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700;color:var(--text)}
 .products small{display:block;color:var(--muted);font-size:.9rem;line-height:1.45;margin-top:2px}
-.tag.free{background:rgba(87,214,141,.14);color:#6fe3a0}
 .tag.addon{background:rgba(163,167,207,.14);color:var(--muted)}
 .store{color:var(--muted);font-size:.85rem;border:1px dashed var(--line);padding:4px 10px;border-radius:8px;white-space:nowrap}
 .legal{margin-top:16px;font-size:.85rem;color:var(--muted)}
@@ -168,37 +167,35 @@ footer{padding:32px 0 40px;color:var(--muted);font-size:.85rem}
       <div class="head">
         <div>
           <h3>Umi Water</h3>
-          <div class="tags"><span class="tag">Unity URP</span></div>
+          <div class="tags"><span class="tag">Unity URP</span><span class="tag">One product · three packages</span></div>
         </div>
       </div>
       <p><strong>Water that looks real and floats real.</strong> Oceans, rivers and lakes for Unity URP, where every wave you see is a wave your boat feels: one water drives both the shader and the physics, so height, normal and velocity can be queried anywhere.</p>
-      <!-- Three Asset Store products: at release each "soon" becomes that product's own Asset Store link. -->
+      <!-- One Asset Store product with three packages: at release "soon" below becomes the product's Asset Store link. -->
       <ul class="products">
         <li>
           <div class="info">
-            <div class="name">Umi Water <span class="tag free">Free</span></div>
-            <small>The core: Gerstner waves, water to the horizon, buoyancy, foam and underwater.</small>
+            <div class="name">Umi Water <span class="tag addon">Core package</span></div>
+            <small>Gerstner waves, water to the horizon, buoyancy, foam and underwater.</small>
           </div>
-          <span class="store">Asset Store · soon</span>
         </li>
         <li>
           <div class="info">
-            <div class="name">Umi Water Pro <span class="tag addon">Add-on</span></div>
+            <div class="name">Umi Water Pro <span class="tag addon">Pro package</span></div>
             <small>FFT ocean, rivers and waterfalls, shores and shore waves, ripples, caustics, reflections.</small>
           </div>
-          <span class="store">Asset Store · soon</span>
         </li>
         <li>
           <div class="info">
-            <div class="name">Umi Boat Physics <span class="tag addon">Add-on</span></div>
+            <div class="name">Umi Boat Physics <span class="tag addon">Boats package</span></div>
             <small>Hull hydrodynamics for your own boats and ships, and moorings.</small>
           </div>
-          <span class="store">Asset Store · soon</span>
         </li>
       </ul>
       <div class="actions">
         <a class="btn" href="https://demo.fatalbug.dev">Try it in your browser</a>
-        <a class="btn ghost" href="https://docs.fatalbug.dev/umi-water/">Documentation</a>
+        <a class="btn ghost" href="https://docs.fatalbug.dev/">Documentation</a>
+        <span class="store">Asset Store · soon</span>
       </div>
     </div>
     <img class="water" src="/img/umi-water.jpg" alt="Umi Water: clear shallow water with caustics, a shore wave and a boat on the horizon" width="1200" height="660" loading="lazy">
